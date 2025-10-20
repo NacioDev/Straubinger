@@ -1,0 +1,471 @@
+<?xml version="1.0" encoding="utf-8"?>
+<package unique-identifier="pub-id" version="2.0" xmlns="http://www.idpf.org/2007/opf">
+<opf:metadata xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:opf="http://www.idpf.org/2007/opf">
+<dc:title>La Sagrada Biblia</dc:title>
+<dc:language>es</dc:language>
+<dc:creator>Juan Straubinger</dc:creator>
+<dc:publisher>ebook.assembler</dc:publisher>
+<dc:date>1951</dc:date>
+<dc:identifier id="pub-id">urn:uuid:fbdae386-9520-43c5-a290-ddf6e4103c01</dc:identifier>
+<opf:meta content="cover-image" name="cover"/>
+</opf:metadata>
+<manifest>
+<item href="toc.ncx" id="ncx" media-type="application/x-dtbncx+xml"/>
+<item href="cover.xhtml" id="cover-page" media-type="application/xhtml+xml"/>
+<item href="assets/cover.jpg" id="cover-image" media-type="image/jpeg"/>
+<item href="title.xhtml" id="title-page" media-type="application/xhtml+xml"/>
+<item href="toc.xhtml" id="toc-page" media-type="application/xhtml+xml"/>
+<item href="file0.xhtml" id="output_file_0" media-type="application/xhtml+xml"/>
+<item href="file1.xhtml" id="output_file_1" media-type="application/xhtml+xml"/>
+<item href="file2.xhtml" id="output_file_2" media-type="application/xhtml+xml"/>
+<item href="file3.xhtml" id="output_file_3" media-type="application/xhtml+xml"/>
+<item href="file4.xhtml" id="output_file_4" media-type="application/xhtml+xml"/>
+<item href="file5.xhtml" id="output_file_5" media-type="application/xhtml+xml"/>
+<item href="file6.xhtml" id="output_file_6" media-type="application/xhtml+xml"/>
+<item href="file7.xhtml" id="output_file_7" media-type="application/xhtml+xml"/>
+<item href="file8.xhtml" id="output_file_8" media-type="application/xhtml+xml"/>
+<item href="file9.xhtml" id="output_file_9" media-type="application/xhtml+xml"/>
+<item href="file10.xhtml" id="output_file_10" media-type="application/xhtml+xml"/>
+<item href="file11.xhtml" id="output_file_11" media-type="application/xhtml+xml"/>
+<item href="file12.xhtml" id="output_file_12" media-type="application/xhtml+xml"/>
+<item href="file13.xhtml" id="output_file_13" media-type="application/xhtml+xml"/>
+<item href="file14.xhtml" id="output_file_14" media-type="application/xhtml+xml"/>
+<item href="file15.xhtml" id="output_file_15" media-type="application/xhtml+xml"/>
+<item href="file16.xhtml" id="output_file_16" media-type="application/xhtml+xml"/>
+<item href="file17.xhtml" id="output_file_17" media-type="application/xhtml+xml"/>
+<item href="file18.xhtml" id="output_file_18" media-type="application/xhtml+xml"/>
+<item href="file19.xhtml" id="output_file_19" media-type="application/xhtml+xml"/>
+<item href="file20.xhtml" id="output_file_20" media-type="application/xhtml+xml"/>
+<item href="file21.xhtml" id="output_file_21" media-type="application/xhtml+xml"/>
+<item href="file22.xhtml" id="output_file_22" media-type="application/xhtml+xml"/>
+<item href="file23.xhtml" id="output_file_23" media-type="application/xhtml+xml"/>
+<item href="file24.xhtml" id="output_file_24" media-type="application/xhtml+xml"/>
+<item href="file25.xhtml" id="output_file_25" media-type="application/xhtml+xml"/>
+<item href="file26.xhtml" id="output_file_26" media-type="application/xhtml+xml"/>
+<item href="file27.xhtml" id="output_file_27" media-type="application/xhtml+xml"/>
+<item href="file28.xhtml" id="output_file_28" media-type="application/xhtml+xml"/>
+<item href="file29.xhtml" id="output_file_29" media-type="application/xhtml+xml"/>
+<item href="file30.xhtml" id="output_file_30" media-type="application/xhtml+xml"/>
+<item href="file31.xhtml" id="output_file_31" media-type="application/xhtml+xml"/>
+<item href="file32.xhtml" id="output_file_32" media-type="application/xhtml+xml"/>
+<item href="file33.xhtml" id="output_file_33" media-type="application/xhtml+xml"/>
+<item href="file34.xhtml" id="output_file_34" media-type="application/xhtml+xml"/>
+<item href="file35.xhtml" id="output_file_35" media-type="application/xhtml+xml"/>
+<item href="file36.xhtml" id="output_file_36" media-type="application/xhtml+xml"/>
+<item href="file37.xhtml" id="output_file_37" media-type="application/xhtml+xml"/>
+<item href="file38.xhtml" id="output_file_38" media-type="application/xhtml+xml"/>
+<item href="file39.xhtml" id="output_file_39" media-type="application/xhtml+xml"/>
+<item href="file40.xhtml" id="output_file_40" media-type="application/xhtml+xml"/>
+<item href="file41.xhtml" id="output_file_41" media-type="application/xhtml+xml"/>
+<item href="file42.xhtml" id="output_file_42" media-type="application/xhtml+xml"/>
+<item href="file43.xhtml" id="output_file_43" media-type="application/xhtml+xml"/>
+<item href="file44.xhtml" id="output_file_44" media-type="application/xhtml+xml"/>
+<item href="file45.xhtml" id="output_file_45" media-type="application/xhtml+xml"/>
+<item href="file46.xhtml" id="output_file_46" media-type="application/xhtml+xml"/>
+<item href="file47.xhtml" id="output_file_47" media-type="application/xhtml+xml"/>
+<item href="file48.xhtml" id="output_file_48" media-type="application/xhtml+xml"/>
+<item href="file49.xhtml" id="output_file_49" media-type="application/xhtml+xml"/>
+<item href="file50.xhtml" id="output_file_50" media-type="application/xhtml+xml"/>
+<item href="file51.xhtml" id="output_file_51" media-type="application/xhtml+xml"/>
+<item href="file52.xhtml" id="output_file_52" media-type="application/xhtml+xml"/>
+<item href="file53.xhtml" id="output_file_53" media-type="application/xhtml+xml"/>
+<item href="file54.xhtml" id="output_file_54" media-type="application/xhtml+xml"/>
+<item href="file55.xhtml" id="output_file_55" media-type="application/xhtml+xml"/>
+<item href="file56.xhtml" id="output_file_56" media-type="application/xhtml+xml"/>
+<item href="file57.xhtml" id="output_file_57" media-type="application/xhtml+xml"/>
+<item href="file58.xhtml" id="output_file_58" media-type="application/xhtml+xml"/>
+<item href="file59.xhtml" id="output_file_59" media-type="application/xhtml+xml"/>
+<item href="file60.xhtml" id="output_file_60" media-type="application/xhtml+xml"/>
+<item href="file61.xhtml" id="output_file_61" media-type="application/xhtml+xml"/>
+<item href="file62.xhtml" id="output_file_62" media-type="application/xhtml+xml"/>
+<item href="file63.xhtml" id="output_file_63" media-type="application/xhtml+xml"/>
+<item href="file64.xhtml" id="output_file_64" media-type="application/xhtml+xml"/>
+<item href="file65.xhtml" id="output_file_65" media-type="application/xhtml+xml"/>
+<item href="file66.xhtml" id="output_file_66" media-type="application/xhtml+xml"/>
+<item href="file67.xhtml" id="output_file_67" media-type="application/xhtml+xml"/>
+<item href="file68.xhtml" id="output_file_68" media-type="application/xhtml+xml"/>
+<item href="file69.xhtml" id="output_file_69" media-type="application/xhtml+xml"/>
+<item href="file70.xhtml" id="output_file_70" media-type="application/xhtml+xml"/>
+<item href="file71.xhtml" id="output_file_71" media-type="application/xhtml+xml"/>
+<item href="file72.xhtml" id="output_file_72" media-type="application/xhtml+xml"/>
+<item href="file73.xhtml" id="output_file_73" media-type="application/xhtml+xml"/>
+<item href="file74.xhtml" id="output_file_74" media-type="application/xhtml+xml"/>
+<item href="file75.xhtml" id="output_file_75" media-type="application/xhtml+xml"/>
+<item href="file76.xhtml" id="output_file_76" media-type="application/xhtml+xml"/>
+<item href="file77.xhtml" id="output_file_77" media-type="application/xhtml+xml"/>
+<item href="file78.xhtml" id="output_file_78" media-type="application/xhtml+xml"/>
+<item href="file79.xhtml" id="output_file_79" media-type="application/xhtml+xml"/>
+<item href="file80.xhtml" id="output_file_80" media-type="application/xhtml+xml"/>
+<item href="file81.xhtml" id="output_file_81" media-type="application/xhtml+xml"/>
+<item href="file82.xhtml" id="output_file_82" media-type="application/xhtml+xml"/>
+<item href="file83.xhtml" id="output_file_83" media-type="application/xhtml+xml"/>
+<item href="file84.xhtml" id="output_file_84" media-type="application/xhtml+xml"/>
+<item href="file85.xhtml" id="output_file_85" media-type="application/xhtml+xml"/>
+<item href="file85_01.xhtml" id="output_file_85_01" media-type="application/xhtml+xml"/>
+<item href="file85_02.xhtml" id="output_file_85_02" media-type="application/xhtml+xml"/>
+<item href="file85_03.xhtml" id="output_file_85_03" media-type="application/xhtml+xml"/>
+<item href="file85_04.xhtml" id="output_file_85_04" media-type="application/xhtml+xml"/>
+<item href="file85_05.xhtml" id="output_file_85_05" media-type="application/xhtml+xml"/>
+<item href="file85_06.xhtml" id="output_file_85_06" media-type="application/xhtml+xml"/>
+<item href="file85_07.xhtml" id="output_file_85_07" media-type="application/xhtml+xml"/>
+<item href="file85_08.xhtml" id="output_file_85_08" media-type="application/xhtml+xml"/>
+<item href="file85_09.xhtml" id="output_file_85_09" media-type="application/xhtml+xml"/>
+<item href="file85_10.xhtml" id="output_file_85_10" media-type="application/xhtml+xml"/>
+<item href="file85_100.xhtml" id="output_file_85_100" media-type="application/xhtml+xml"/>
+<item href="file85_101.xhtml" id="output_file_85_101" media-type="application/xhtml+xml"/>
+<item href="file85_102.xhtml" id="output_file_85_102" media-type="application/xhtml+xml"/>
+<item href="file85_103.xhtml" id="output_file_85_103" media-type="application/xhtml+xml"/>
+<item href="file85_104.xhtml" id="output_file_85_104" media-type="application/xhtml+xml"/>
+<item href="file85_105.xhtml" id="output_file_85_105" media-type="application/xhtml+xml"/>
+<item href="file85_106.xhtml" id="output_file_85_106" media-type="application/xhtml+xml"/>
+<item href="file85_107.xhtml" id="output_file_85_107" media-type="application/xhtml+xml"/>
+<item href="file85_108.xhtml" id="output_file_85_108" media-type="application/xhtml+xml"/>
+<item href="file85_109.xhtml" id="output_file_85_109" media-type="application/xhtml+xml"/>
+<item href="file85_11.xhtml" id="output_file_85_11" media-type="application/xhtml+xml"/>
+<item href="file85_110.xhtml" id="output_file_85_110" media-type="application/xhtml+xml"/>
+<item href="file85_111.xhtml" id="output_file_85_111" media-type="application/xhtml+xml"/>
+<item href="file85_112.xhtml" id="output_file_85_112" media-type="application/xhtml+xml"/>
+<item href="file85_113.xhtml" id="output_file_85_113" media-type="application/xhtml+xml"/>
+<item href="file85_114.xhtml" id="output_file_85_114" media-type="application/xhtml+xml"/>
+<item href="file85_115.xhtml" id="output_file_85_115" media-type="application/xhtml+xml"/>
+<item href="file85_116.xhtml" id="output_file_85_116" media-type="application/xhtml+xml"/>
+<item href="file85_117.xhtml" id="output_file_85_117" media-type="application/xhtml+xml"/>
+<item href="file85_118.xhtml" id="output_file_85_118" media-type="application/xhtml+xml"/>
+<item href="file85_119.xhtml" id="output_file_85_119" media-type="application/xhtml+xml"/>
+<item href="file85_12.xhtml" id="output_file_85_12" media-type="application/xhtml+xml"/>
+<item href="file85_120.xhtml" id="output_file_85_120" media-type="application/xhtml+xml"/>
+<item href="file85_121.xhtml" id="output_file_85_121" media-type="application/xhtml+xml"/>
+<item href="file85_122.xhtml" id="output_file_85_122" media-type="application/xhtml+xml"/>
+<item href="file85_123.xhtml" id="output_file_85_123" media-type="application/xhtml+xml"/>
+<item href="file85_124.xhtml" id="output_file_85_124" media-type="application/xhtml+xml"/>
+<item href="file85_125.xhtml" id="output_file_85_125" media-type="application/xhtml+xml"/>
+<item href="file85_126.xhtml" id="output_file_85_126" media-type="application/xhtml+xml"/>
+<item href="file85_127.xhtml" id="output_file_85_127" media-type="application/xhtml+xml"/>
+<item href="file85_128.xhtml" id="output_file_85_128" media-type="application/xhtml+xml"/>
+<item href="file85_129.xhtml" id="output_file_85_129" media-type="application/xhtml+xml"/>
+<item href="file85_13.xhtml" id="output_file_85_13" media-type="application/xhtml+xml"/>
+<item href="file85_130.xhtml" id="output_file_85_130" media-type="application/xhtml+xml"/>
+<item href="file85_14.xhtml" id="output_file_85_14" media-type="application/xhtml+xml"/>
+<item href="file85_15.xhtml" id="output_file_85_15" media-type="application/xhtml+xml"/>
+<item href="file85_16.xhtml" id="output_file_85_16" media-type="application/xhtml+xml"/>
+<item href="file85_17.xhtml" id="output_file_85_17" media-type="application/xhtml+xml"/>
+<item href="file85_18.xhtml" id="output_file_85_18" media-type="application/xhtml+xml"/>
+<item href="file85_19.xhtml" id="output_file_85_19" media-type="application/xhtml+xml"/>
+<item href="file85_20.xhtml" id="output_file_85_20" media-type="application/xhtml+xml"/>
+<item href="file85_21.xhtml" id="output_file_85_21" media-type="application/xhtml+xml"/>
+<item href="file85_22.xhtml" id="output_file_85_22" media-type="application/xhtml+xml"/>
+<item href="file85_23.xhtml" id="output_file_85_23" media-type="application/xhtml+xml"/>
+<item href="file85_24.xhtml" id="output_file_85_24" media-type="application/xhtml+xml"/>
+<item href="file85_25.xhtml" id="output_file_85_25" media-type="application/xhtml+xml"/>
+<item href="file85_26.xhtml" id="output_file_85_26" media-type="application/xhtml+xml"/>
+<item href="file85_27.xhtml" id="output_file_85_27" media-type="application/xhtml+xml"/>
+<item href="file85_28.xhtml" id="output_file_85_28" media-type="application/xhtml+xml"/>
+<item href="file85_29.xhtml" id="output_file_85_29" media-type="application/xhtml+xml"/>
+<item href="file85_30.xhtml" id="output_file_85_30" media-type="application/xhtml+xml"/>
+<item href="file85_31.xhtml" id="output_file_85_31" media-type="application/xhtml+xml"/>
+<item href="file85_32.xhtml" id="output_file_85_32" media-type="application/xhtml+xml"/>
+<item href="file85_33.xhtml" id="output_file_85_33" media-type="application/xhtml+xml"/>
+<item href="file85_34.xhtml" id="output_file_85_34" media-type="application/xhtml+xml"/>
+<item href="file85_35.xhtml" id="output_file_85_35" media-type="application/xhtml+xml"/>
+<item href="file85_36.xhtml" id="output_file_85_36" media-type="application/xhtml+xml"/>
+<item href="file85_37.xhtml" id="output_file_85_37" media-type="application/xhtml+xml"/>
+<item href="file85_38.xhtml" id="output_file_85_38" media-type="application/xhtml+xml"/>
+<item href="file85_39.xhtml" id="output_file_85_39" media-type="application/xhtml+xml"/>
+<item href="file85_40.xhtml" id="output_file_85_40" media-type="application/xhtml+xml"/>
+<item href="file85_41.xhtml" id="output_file_85_41" media-type="application/xhtml+xml"/>
+<item href="file85_42.xhtml" id="output_file_85_42" media-type="application/xhtml+xml"/>
+<item href="file85_43.xhtml" id="output_file_85_43" media-type="application/xhtml+xml"/>
+<item href="file85_44.xhtml" id="output_file_85_44" media-type="application/xhtml+xml"/>
+<item href="file85_45.xhtml" id="output_file_85_45" media-type="application/xhtml+xml"/>
+<item href="file85_46.xhtml" id="output_file_85_46" media-type="application/xhtml+xml"/>
+<item href="file85_47.xhtml" id="output_file_85_47" media-type="application/xhtml+xml"/>
+<item href="file85_48.xhtml" id="output_file_85_48" media-type="application/xhtml+xml"/>
+<item href="file85_49.xhtml" id="output_file_85_49" media-type="application/xhtml+xml"/>
+<item href="file85_50.xhtml" id="output_file_85_50" media-type="application/xhtml+xml"/>
+<item href="file85_51.xhtml" id="output_file_85_51" media-type="application/xhtml+xml"/>
+<item href="file85_52.xhtml" id="output_file_85_52" media-type="application/xhtml+xml"/>
+<item href="file85_53.xhtml" id="output_file_85_53" media-type="application/xhtml+xml"/>
+<item href="file85_54.xhtml" id="output_file_85_54" media-type="application/xhtml+xml"/>
+<item href="file85_55.xhtml" id="output_file_85_55" media-type="application/xhtml+xml"/>
+<item href="file85_56.xhtml" id="output_file_85_56" media-type="application/xhtml+xml"/>
+<item href="file85_57.xhtml" id="output_file_85_57" media-type="application/xhtml+xml"/>
+<item href="file85_58.xhtml" id="output_file_85_58" media-type="application/xhtml+xml"/>
+<item href="file85_59.xhtml" id="output_file_85_59" media-type="application/xhtml+xml"/>
+<item href="file85_60.xhtml" id="output_file_85_60" media-type="application/xhtml+xml"/>
+<item href="file85_61.xhtml" id="output_file_85_61" media-type="application/xhtml+xml"/>
+<item href="file85_62.xhtml" id="output_file_85_62" media-type="application/xhtml+xml"/>
+<item href="file85_63.xhtml" id="output_file_85_63" media-type="application/xhtml+xml"/>
+<item href="file85_64.xhtml" id="output_file_85_64" media-type="application/xhtml+xml"/>
+<item href="file85_65.xhtml" id="output_file_85_65" media-type="application/xhtml+xml"/>
+<item href="file85_66.xhtml" id="output_file_85_66" media-type="application/xhtml+xml"/>
+<item href="file85_67.xhtml" id="output_file_85_67" media-type="application/xhtml+xml"/>
+<item href="file85_68.xhtml" id="output_file_85_68" media-type="application/xhtml+xml"/>
+<item href="file85_69.xhtml" id="output_file_85_69" media-type="application/xhtml+xml"/>
+<item href="file85_70.xhtml" id="output_file_85_70" media-type="application/xhtml+xml"/>
+<item href="file85_71.xhtml" id="output_file_85_71" media-type="application/xhtml+xml"/>
+<item href="file85_72.xhtml" id="output_file_85_72" media-type="application/xhtml+xml"/>
+<item href="file85_73.xhtml" id="output_file_85_73" media-type="application/xhtml+xml"/>
+<item href="file85_74.xhtml" id="output_file_85_74" media-type="application/xhtml+xml"/>
+<item href="file85_75.xhtml" id="output_file_85_75" media-type="application/xhtml+xml"/>
+<item href="file85_76.xhtml" id="output_file_85_76" media-type="application/xhtml+xml"/>
+<item href="file85_77.xhtml" id="output_file_85_77" media-type="application/xhtml+xml"/>
+<item href="file85_78.xhtml" id="output_file_85_78" media-type="application/xhtml+xml"/>
+<item href="file85_79.xhtml" id="output_file_85_79" media-type="application/xhtml+xml"/>
+<item href="file85_80.xhtml" id="output_file_85_80" media-type="application/xhtml+xml"/>
+<item href="file85_81.xhtml" id="output_file_85_81" media-type="application/xhtml+xml"/>
+<item href="file85_82.xhtml" id="output_file_85_82" media-type="application/xhtml+xml"/>
+<item href="file85_83.xhtml" id="output_file_85_83" media-type="application/xhtml+xml"/>
+<item href="file85_84.xhtml" id="output_file_85_84" media-type="application/xhtml+xml"/>
+<item href="file85_85.xhtml" id="output_file_85_85" media-type="application/xhtml+xml"/>
+<item href="file85_86.xhtml" id="output_file_85_86" media-type="application/xhtml+xml"/>
+<item href="file85_87.xhtml" id="output_file_85_87" media-type="application/xhtml+xml"/>
+<item href="file85_88.xhtml" id="output_file_85_88" media-type="application/xhtml+xml"/>
+<item href="file85_89.xhtml" id="output_file_85_89" media-type="application/xhtml+xml"/>
+<item href="file85_90.xhtml" id="output_file_85_90" media-type="application/xhtml+xml"/>
+<item href="file85_91.xhtml" id="output_file_85_91" media-type="application/xhtml+xml"/>
+<item href="file85_92.xhtml" id="output_file_85_92" media-type="application/xhtml+xml"/>
+<item href="file85_93.xhtml" id="output_file_85_93" media-type="application/xhtml+xml"/>
+<item href="file85_94.xhtml" id="output_file_85_94" media-type="application/xhtml+xml"/>
+<item href="file85_95.xhtml" id="output_file_85_95" media-type="application/xhtml+xml"/>
+<item href="file85_96.xhtml" id="output_file_85_96" media-type="application/xhtml+xml"/>
+<item href="file85_97.xhtml" id="output_file_85_97" media-type="application/xhtml+xml"/>
+<item href="file85_98.xhtml" id="output_file_85_98" media-type="application/xhtml+xml"/>
+<item href="file85_99.xhtml" id="output_file_85_99" media-type="application/xhtml+xml"/>
+<item href="file86.xhtml" id="output_file_86" media-type="application/xhtml+xml"/>
+<item href="assets/title.css" id="res0" media-type="text/css"/>
+<item href="assets/cover_smashwords.jpg" id="res1" media-type="image/jpeg"/>
+<item href="assets/separator.png" id="res2" media-type="image/png"/>
+<item href="assets/main.css" id="res3" media-type="text/css"/>
+<item href="assets/cover_kdp.jpg" id="res5" media-type="image/jpeg"/>
+<item href="assets/toc.css" id="res6" media-type="text/css"/>
+<item href="assets/header.jpg" id="res7" media-type="image/jpeg"/>
+<item href="assets/cover.css" id="res8" media-type="text/css"/>
+</manifest>
+<spine toc="ncx">
+<itemref idref="cover-page"/>
+<itemref idref="toc-page"/>
+<itemref idref="title-page"/>
+<itemref idref="output_file_0"/>
+<itemref idref="output_file_1"/>
+<itemref idref="output_file_2"/>
+<itemref idref="output_file_3"/>
+<itemref idref="output_file_4"/>
+<itemref idref="output_file_5"/>
+<itemref idref="output_file_6"/>
+<itemref idref="output_file_7"/>
+<itemref idref="output_file_8"/>
+<itemref idref="output_file_9"/>
+<itemref idref="output_file_10"/>
+<itemref idref="output_file_11"/>
+<itemref idref="output_file_12"/>
+<itemref idref="output_file_13"/>
+<itemref idref="output_file_14"/>
+<itemref idref="output_file_15"/>
+<itemref idref="output_file_16"/>
+<itemref idref="output_file_17"/>
+<itemref idref="output_file_18"/>
+<itemref idref="output_file_19"/>
+<itemref idref="output_file_20"/>
+<itemref idref="output_file_21"/>
+<itemref idref="output_file_22"/>
+<itemref idref="output_file_23"/>
+<itemref idref="output_file_24"/>
+<itemref idref="output_file_25"/>
+<itemref idref="output_file_26"/>
+<itemref idref="output_file_27"/>
+<itemref idref="output_file_28"/>
+<itemref idref="output_file_29"/>
+<itemref idref="output_file_30"/>
+<itemref idref="output_file_31"/>
+<itemref idref="output_file_32"/>
+<itemref idref="output_file_33"/>
+<itemref idref="output_file_34"/>
+<itemref idref="output_file_35"/>
+<itemref idref="output_file_36"/>
+<itemref idref="output_file_37"/>
+<itemref idref="output_file_38"/>
+<itemref idref="output_file_39"/>
+<itemref idref="output_file_40"/>
+<itemref idref="output_file_41"/>
+<itemref idref="output_file_42"/>
+<itemref idref="output_file_43"/>
+<itemref idref="output_file_44"/>
+<itemref idref="output_file_45"/>
+<itemref idref="output_file_46"/>
+<itemref idref="output_file_47"/>
+<itemref idref="output_file_48"/>
+<itemref idref="output_file_49"/>
+<itemref idref="output_file_50"/>
+<itemref idref="output_file_51"/>
+<itemref idref="output_file_52"/>
+<itemref idref="output_file_53"/>
+<itemref idref="output_file_54"/>
+<itemref idref="output_file_55"/>
+<itemref idref="output_file_56"/>
+<itemref idref="output_file_57"/>
+<itemref idref="output_file_58"/>
+<itemref idref="output_file_59"/>
+<itemref idref="output_file_60"/>
+<itemref idref="output_file_61"/>
+<itemref idref="output_file_62"/>
+<itemref idref="output_file_63"/>
+<itemref idref="output_file_64"/>
+<itemref idref="output_file_65"/>
+<itemref idref="output_file_66"/>
+<itemref idref="output_file_67"/>
+<itemref idref="output_file_68"/>
+<itemref idref="output_file_69"/>
+<itemref idref="output_file_70"/>
+<itemref idref="output_file_71"/>
+<itemref idref="output_file_72"/>
+<itemref idref="output_file_73"/>
+<itemref idref="output_file_74"/>
+<itemref idref="output_file_75"/>
+<itemref idref="output_file_76"/>
+<itemref idref="output_file_77"/>
+<itemref idref="output_file_78"/>
+<itemref idref="output_file_79"/>
+<itemref idref="output_file_80"/>
+<itemref idref="output_file_81"/>
+<itemref idref="output_file_82"/>
+<itemref idref="output_file_83"/>
+<itemref idref="output_file_84"/>
+<itemref idref="output_file_85"/>
+<itemref idref="output_file_85_01"/>
+<itemref idref="output_file_85_02"/>
+<itemref idref="output_file_85_03"/>
+<itemref idref="output_file_85_04"/>
+<itemref idref="output_file_85_05"/>
+<itemref idref="output_file_85_06"/>
+<itemref idref="output_file_85_07"/>
+<itemref idref="output_file_85_08"/>
+<itemref idref="output_file_85_09"/>
+<itemref idref="output_file_85_10"/>
+<itemref idref="output_file_85_100"/>
+<itemref idref="output_file_85_101"/>
+<itemref idref="output_file_85_102"/>
+<itemref idref="output_file_85_103"/>
+<itemref idref="output_file_85_104"/>
+<itemref idref="output_file_85_105"/>
+<itemref idref="output_file_85_106"/>
+<itemref idref="output_file_85_107"/>
+<itemref idref="output_file_85_108"/>
+<itemref idref="output_file_85_109"/>
+<itemref idref="output_file_85_11"/>
+<itemref idref="output_file_85_110"/>
+<itemref idref="output_file_85_111"/>
+<itemref idref="output_file_85_112"/>
+<itemref idref="output_file_85_113"/>
+<itemref idref="output_file_85_114"/>
+<itemref idref="output_file_85_115"/>
+<itemref idref="output_file_85_116"/>
+<itemref idref="output_file_85_117"/>
+<itemref idref="output_file_85_118"/>
+<itemref idref="output_file_85_119"/>
+<itemref idref="output_file_85_12"/>
+<itemref idref="output_file_85_120"/>
+<itemref idref="output_file_85_121"/>
+<itemref idref="output_file_85_122"/>
+<itemref idref="output_file_85_123"/>
+<itemref idref="output_file_85_124"/>
+<itemref idref="output_file_85_125"/>
+<itemref idref="output_file_85_126"/>
+<itemref idref="output_file_85_127"/>
+<itemref idref="output_file_85_128"/>
+<itemref idref="output_file_85_129"/>
+<itemref idref="output_file_85_13"/>
+<itemref idref="output_file_85_130"/>
+<itemref idref="output_file_85_14"/>
+<itemref idref="output_file_85_15"/>
+<itemref idref="output_file_85_16"/>
+<itemref idref="output_file_85_17"/>
+<itemref idref="output_file_85_18"/>
+<itemref idref="output_file_85_19"/>
+<itemref idref="output_file_85_20"/>
+<itemref idref="output_file_85_21"/>
+<itemref idref="output_file_85_22"/>
+<itemref idref="output_file_85_23"/>
+<itemref idref="output_file_85_24"/>
+<itemref idref="output_file_85_25"/>
+<itemref idref="output_file_85_26"/>
+<itemref idref="output_file_85_27"/>
+<itemref idref="output_file_85_28"/>
+<itemref idref="output_file_85_29"/>
+<itemref idref="output_file_85_30"/>
+<itemref idref="output_file_85_31"/>
+<itemref idref="output_file_85_32"/>
+<itemref idref="output_file_85_33"/>
+<itemref idref="output_file_85_34"/>
+<itemref idref="output_file_85_35"/>
+<itemref idref="output_file_85_36"/>
+<itemref idref="output_file_85_37"/>
+<itemref idref="output_file_85_38"/>
+<itemref idref="output_file_85_39"/>
+<itemref idref="output_file_85_40"/>
+<itemref idref="output_file_85_41"/>
+<itemref idref="output_file_85_42"/>
+<itemref idref="output_file_85_43"/>
+<itemref idref="output_file_85_44"/>
+<itemref idref="output_file_85_45"/>
+<itemref idref="output_file_85_46"/>
+<itemref idref="output_file_85_47"/>
+<itemref idref="output_file_85_48"/>
+<itemref idref="output_file_85_49"/>
+<itemref idref="output_file_85_50"/>
+<itemref idref="output_file_85_51"/>
+<itemref idref="output_file_85_52"/>
+<itemref idref="output_file_85_53"/>
+<itemref idref="output_file_85_54"/>
+<itemref idref="output_file_85_55"/>
+<itemref idref="output_file_85_56"/>
+<itemref idref="output_file_85_57"/>
+<itemref idref="output_file_85_58"/>
+<itemref idref="output_file_85_59"/>
+<itemref idref="output_file_85_60"/>
+<itemref idref="output_file_85_61"/>
+<itemref idref="output_file_85_62"/>
+<itemref idref="output_file_85_63"/>
+<itemref idref="output_file_85_64"/>
+<itemref idref="output_file_85_65"/>
+<itemref idref="output_file_85_66"/>
+<itemref idref="output_file_85_67"/>
+<itemref idref="output_file_85_68"/>
+<itemref idref="output_file_85_69"/>
+<itemref idref="output_file_85_70"/>
+<itemref idref="output_file_85_71"/>
+<itemref idref="output_file_85_72"/>
+<itemref idref="output_file_85_73"/>
+<itemref idref="output_file_85_74"/>
+<itemref idref="output_file_85_75"/>
+<itemref idref="output_file_85_76"/>
+<itemref idref="output_file_85_77"/>
+<itemref idref="output_file_85_78"/>
+<itemref idref="output_file_85_79"/>
+<itemref idref="output_file_85_80"/>
+<itemref idref="output_file_85_81"/>
+<itemref idref="output_file_85_82"/>
+<itemref idref="output_file_85_83"/>
+<itemref idref="output_file_85_84"/>
+<itemref idref="output_file_85_85"/>
+<itemref idref="output_file_85_86"/>
+<itemref idref="output_file_85_87"/>
+<itemref idref="output_file_85_88"/>
+<itemref idref="output_file_85_89"/>
+<itemref idref="output_file_85_90"/>
+<itemref idref="output_file_85_91"/>
+<itemref idref="output_file_85_92"/>
+<itemref idref="output_file_85_93"/>
+<itemref idref="output_file_85_94"/>
+<itemref idref="output_file_85_95"/>
+<itemref idref="output_file_85_96"/>
+<itemref idref="output_file_85_97"/>
+<itemref idref="output_file_85_98"/>
+<itemref idref="output_file_85_99"/>
+<itemref idref="output_file_86"/>
+</spine>
+<guide>
+<reference href="cover.xhtml" title="Cover" type="cover"/>
+<reference href="toc.xhtml" title="Table of Contents" type="toc"/>
+<reference href="title.xhtml" title="Beginning" type="text"/>
+</guide>
+</package>

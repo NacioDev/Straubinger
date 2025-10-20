@@ -1,0 +1,102 @@
+body {
+    text-align: left;
+}
+
+a[href], a[href]:visited {
+    color: #14c;
+    text-decoration: none;
+    font-weight: normal;
+    font-variant: normal;
+}
+
+p, div {
+    margin: 0;
+}
+
+p {
+    text-indent: 1.4em;
+}
+
+p.margin {
+    margin-top: 1em;
+}
+
+p.noindent {
+    text-indent: 0;
+}
+
+h4, h5, h6 {
+    font-weight: bold;
+    font-variant: normal;
+    text-align: center;
+    text-indent: 0;
+}
+
+h4 {
+    font-size: 1.25em;
+}
+
+h5, h6 {
+    font-size: 1em;
+}
+
+h4, h5 {
+    margin: 2em 0 1em 0;
+}
+
+h6 {
+    margin: 1em 0 1em 0;
+}
+
+h5 + h5 {
+    margin: 1em 0 1em 0;
+}
+
+h6.CapHeader, div.CapHeader {
+    text-align: center;
+    margin-top: 1.6em;
+    margin-bottom: 2.6em;
+    line-height: 160%;
+}
+
+h6.CapHeader > a, div.CapHeader > h6 > a {
+    margin: 2px;
+    font-weight: normal;
+}
+
+h6.Capitulo {
+    text-indent: 0;
+    text-align: center;
+}
+
+h6.Capitulo > a {
+    font-weight: normal;
+}
+
+span.anterior, span.siguiente {
+    font-weight: normal;
+}
+
+/*.Prologo, .Testamentos, .LibrosAT, .Evangelios, .Secciones, .Cartas, .Apocalipsis {*/
+/*}*/
+
+.Indice h6 {
+    text-indent: 0;
+    line-height: 160%;
+    text-align: center;
+    margin-top: 1em;
+}
+
+.Indice h6 > a {
+    margin: 2px;
+    font-weight: normal;
+}
+
+.ftn {
+    font-size: 1em;
+}
+
+.separator {
+    text-align: center;
+    margin: 40px 0;
+}

@@ -1,0 +1,550 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE ncx PUBLIC "-//NISO//DTD ncx 2005-1//EN" "http://www.daisy.org/z3986/2005/ncx-2005-1.dtd">
+<ncx xmlns="http://www.daisy.org/z3986/2005/ncx/" version="2005-1" xml:lang="en-US">
+<head>
+        <meta name="dtb:uid" content="urn:uuid:fbdae386-9520-43c5-a290-ddf6e4103c01"/>
+</head>
+<docTitle><text>La Sagrada Biblia</text></docTitle>
+<navMap>
+<navPoint id="ncx_cover" playOrder="1">
+    <navLabel>
+        <text>PORTADA</text>
+    </navLabel>
+    <content src="cover.xhtml"/>
+</navPoint>
+<navPoint id="ncx_toc" playOrder="2">
+    <navLabel>
+        <text>ÍNDICE</text>
+    </navLabel>
+    <content src="toc.xhtml"/>
+</navPoint>
+<navPoint id="ncx_title" playOrder="3">
+    <navLabel>
+        <text>TÍTULO</text>
+    </navLabel>
+    <content src="title.xhtml"/>
+</navPoint>
+<navPoint id="acr1" playOrder="4">
+    <navLabel>
+        <text>PRÓLOGO</text>
+    </navLabel>
+    <content src="file0.xhtml#acr1"/>
+</navPoint>
+<navPoint id="acr2" playOrder="5">
+    <navLabel>
+        <text>ANTIGUO TESTAMENTO</text>
+    </navLabel>
+    <content src="file1.xhtml#acr2"/>
+</navPoint>
+<navPoint id="acr3" playOrder="6">
+    <navLabel>
+        <text>EL PENTATEUCO</text>
+    </navLabel>
+    <content src="file2.xhtml#acr3"/>
+</navPoint>
+<navPoint id="acr4" playOrder="7">
+    <navLabel>
+        <text>GÉNESIS</text>
+    </navLabel>
+    <content src="file3.xhtml#acr4"/>
+</navPoint>
+<navPoint id="acr5" playOrder="8">
+    <navLabel>
+        <text>ÉXODO</text>
+    </navLabel>
+    <content src="file4.xhtml#acr5"/>
+</navPoint>
+<navPoint id="acr6" playOrder="9">
+    <navLabel>
+        <text>LEVÍTICO</text>
+    </navLabel>
+    <content src="file5.xhtml#acr6"/>
+</navPoint>
+<navPoint id="acr7" playOrder="10">
+    <navLabel>
+        <text>NÚMEROS</text>
+    </navLabel>
+    <content src="file6.xhtml#acr7"/>
+</navPoint>
+<navPoint id="acr8" playOrder="11">
+    <navLabel>
+        <text>DEUTERONOMIO</text>
+    </navLabel>
+    <content src="file7.xhtml#acr8"/>
+</navPoint>
+<navPoint id="acr9" playOrder="12">
+    <navLabel>
+        <text>LIBROS HISTÓRICOS</text>
+    </navLabel>
+    <content src="file8.xhtml#acr9"/>
+</navPoint>
+<navPoint id="acr10" playOrder="13">
+    <navLabel>
+        <text>JOSUÉ</text>
+    </navLabel>
+    <content src="file9.xhtml#acr10"/>
+</navPoint>
+<navPoint id="acr11" playOrder="14">
+    <navLabel>
+        <text>JUECES</text>
+    </navLabel>
+    <content src="file10.xhtml#acr11"/>
+</navPoint>
+<navPoint id="acr12" playOrder="15">
+    <navLabel>
+        <text>RUT</text>
+    </navLabel>
+    <content src="file11.xhtml#acr12"/>
+</navPoint>
+<navPoint id="acr13" playOrder="16">
+    <navLabel>
+        <text>I REYES (1 SAMUEL)</text>
+    </navLabel>
+    <content src="file12.xhtml#acr13"/>
+</navPoint>
+<navPoint id="acr14" playOrder="17">
+    <navLabel>
+        <text>II REYES (2 SAMUEL)</text>
+    </navLabel>
+    <content src="file13.xhtml#acr14"/>
+</navPoint>
+<navPoint id="acr15" playOrder="18">
+    <navLabel>
+        <text>III REYES (1 REYES)</text>
+    </navLabel>
+    <content src="file14.xhtml#acr15"/>
+</navPoint>
+<navPoint id="acr16" playOrder="19">
+    <navLabel>
+        <text>IV REYES (2 REYES)</text>
+    </navLabel>
+    <content src="file15.xhtml#acr16"/>
+</navPoint>
+<navPoint id="acr17" playOrder="20">
+    <navLabel>
+        <text>I PARALIPÓMENOS (1 CRÓNICAS)</text>
+    </navLabel>
+    <content src="file16.xhtml#acr17"/>
+</navPoint>
+<navPoint id="acr18" playOrder="21">
+    <navLabel>
+        <text>II PARALIPÓMENOS (2 CRÓNICAS)</text>
+    </navLabel>
+    <content src="file17.xhtml#acr18"/>
+</navPoint>
+<navPoint id="acr19" playOrder="22">
+    <navLabel>
+        <text>ESDRAS</text>
+    </navLabel>
+    <content src="file18.xhtml#acr19"/>
+</navPoint>
+<navPoint id="acr20" playOrder="23">
+    <navLabel>
+        <text>NEHEMÍAS</text>
+    </navLabel>
+    <content src="file19.xhtml#acr20"/>
+</navPoint>
+<navPoint id="acr21" playOrder="24">
+    <navLabel>
+        <text>TOBÍAS</text>
+    </navLabel>
+    <content src="file20.xhtml#acr21"/>
+</navPoint>
+<navPoint id="acr22" playOrder="25">
+    <navLabel>
+        <text>JUDIT</text>
+    </navLabel>
+    <content src="file21.xhtml#acr22"/>
+</navPoint>
+<navPoint id="acr23" playOrder="26">
+    <navLabel>
+        <text>ESTER</text>
+    </navLabel>
+    <content src="file22.xhtml#acr23"/>
+</navPoint>
+<navPoint id="acr24" playOrder="27">
+    <navLabel>
+        <text>I MACABEOS</text>
+    </navLabel>
+    <content src="file23.xhtml#acr24"/>
+</navPoint>
+<navPoint id="acr25" playOrder="28">
+    <navLabel>
+        <text>II MACABEOS</text>
+    </navLabel>
+    <content src="file24.xhtml#acr25"/>
+</navPoint>
+<navPoint id="acr26" playOrder="29">
+    <navLabel>
+        <text>LIBROS POÉTICOS Y SAPIENCIALES</text>
+    </navLabel>
+    <content src="file25.xhtml#acr26"/>
+</navPoint>
+<navPoint id="acr27" playOrder="30">
+    <navLabel>
+        <text>JOB</text>
+    </navLabel>
+    <content src="file26.xhtml#acr27"/>
+</navPoint>
+<navPoint id="acr28" playOrder="31">
+    <navLabel>
+        <text>LOS SALMOS</text>
+    </navLabel>
+    <content src="file27.xhtml#acr28"/>
+</navPoint>
+<navPoint id="acr29" playOrder="32">
+    <navLabel>
+        <text>PROVERBIOS</text>
+    </navLabel>
+    <content src="file28.xhtml#acr29"/>
+</navPoint>
+<navPoint id="acr30" playOrder="33">
+    <navLabel>
+        <text>ECLESIASTÉS O COHÉLET</text>
+    </navLabel>
+    <content src="file29.xhtml#acr30"/>
+</navPoint>
+<navPoint id="acr31" playOrder="34">
+    <navLabel>
+        <text>CANTAR DE LOS CANTARES</text>
+    </navLabel>
+    <content src="file30.xhtml#acr31"/>
+</navPoint>
+<navPoint id="acr32" playOrder="35">
+    <navLabel>
+        <text>SABIDURÍA</text>
+    </navLabel>
+    <content src="file31.xhtml#acr32"/>
+</navPoint>
+<navPoint id="acr33" playOrder="36">
+    <navLabel>
+        <text>ECLESIÁSTICO O BEN SIRÁ</text>
+    </navLabel>
+    <content src="file32.xhtml#acr33"/>
+</navPoint>
+<navPoint id="acr34" playOrder="37">
+    <navLabel>
+        <text>LIBROS PROFÉTICOS</text>
+    </navLabel>
+    <content src="file33.xhtml#acr34"/>
+</navPoint>
+<navPoint id="acr35" playOrder="38">
+    <navLabel>
+        <text>ISAÍAS</text>
+    </navLabel>
+    <content src="file34.xhtml#acr35"/>
+</navPoint>
+<navPoint id="acr36" playOrder="39">
+    <navLabel>
+        <text>JEREMÍAS</text>
+    </navLabel>
+    <content src="file35.xhtml#acr36"/>
+</navPoint>
+<navPoint id="acr37" playOrder="40">
+    <navLabel>
+        <text>LAMENTACIONES</text>
+    </navLabel>
+    <content src="file36.xhtml#acr37"/>
+</navPoint>
+<navPoint id="acr38" playOrder="41">
+    <navLabel>
+        <text>BARUC</text>
+    </navLabel>
+    <content src="file37.xhtml#acr38"/>
+</navPoint>
+<navPoint id="acr39" playOrder="42">
+    <navLabel>
+        <text>EZEQUIEL</text>
+    </navLabel>
+    <content src="file38.xhtml#acr39"/>
+</navPoint>
+<navPoint id="acr40" playOrder="43">
+    <navLabel>
+        <text>DANIEL</text>
+    </navLabel>
+    <content src="file39.xhtml#acr40"/>
+</navPoint>
+<navPoint id="acr41" playOrder="44">
+    <navLabel>
+        <text>OSEAS</text>
+    </navLabel>
+    <content src="file40.xhtml#acr41"/>
+</navPoint>
+<navPoint id="acr42" playOrder="45">
+    <navLabel>
+        <text>JOEL</text>
+    </navLabel>
+    <content src="file41.xhtml#acr42"/>
+</navPoint>
+<navPoint id="acr43" playOrder="46">
+    <navLabel>
+        <text>AMÓS</text>
+    </navLabel>
+    <content src="file42.xhtml#acr43"/>
+</navPoint>
+<navPoint id="acr44" playOrder="47">
+    <navLabel>
+        <text>ABDÍAS</text>
+    </navLabel>
+    <content src="file43.xhtml#acr44"/>
+</navPoint>
+<navPoint id="acr45" playOrder="48">
+    <navLabel>
+        <text>JONÁS</text>
+    </navLabel>
+    <content src="file44.xhtml#acr45"/>
+</navPoint>
+<navPoint id="acr46" playOrder="49">
+    <navLabel>
+        <text>MIQUEAS</text>
+    </navLabel>
+    <content src="file45.xhtml#acr46"/>
+</navPoint>
+<navPoint id="acr47" playOrder="50">
+    <navLabel>
+        <text>NAHÚM</text>
+    </navLabel>
+    <content src="file46.xhtml#acr47"/>
+</navPoint>
+<navPoint id="acr48" playOrder="51">
+    <navLabel>
+        <text>HABACUC</text>
+    </navLabel>
+    <content src="file47.xhtml#acr48"/>
+</navPoint>
+<navPoint id="acr49" playOrder="52">
+    <navLabel>
+        <text>SOFONÍAS</text>
+    </navLabel>
+    <content src="file48.xhtml#acr49"/>
+</navPoint>
+<navPoint id="acr50" playOrder="53">
+    <navLabel>
+        <text>AGEO</text>
+    </navLabel>
+    <content src="file49.xhtml#acr50"/>
+</navPoint>
+<navPoint id="acr51" playOrder="54">
+    <navLabel>
+        <text>ZACARÍAS</text>
+    </navLabel>
+    <content src="file50.xhtml#acr51"/>
+</navPoint>
+<navPoint id="acr52" playOrder="55">
+    <navLabel>
+        <text>MALAQUÍAS</text>
+    </navLabel>
+    <content src="file51.xhtml#acr52"/>
+</navPoint>
+<navPoint id="acr53" playOrder="56">
+    <navLabel>
+        <text>NUEVO TESTAMENTO</text>
+    </navLabel>
+    <content src="file52.xhtml#acr53"/>
+</navPoint>
+<navPoint id="acr54" playOrder="57">
+    <navLabel>
+        <text>SANTOS EVANGELIOS</text>
+    </navLabel>
+    <content src="file53.xhtml#acr54"/>
+</navPoint>
+<navPoint id="acr55" playOrder="58">
+    <navLabel>
+        <text>EVANGELIO DE N. S. JESUCRISTO SEGÚN SAN MATEO</text>
+    </navLabel>
+    <content src="file54.xhtml#acr55"/>
+</navPoint>
+<navPoint id="acr56" playOrder="59">
+    <navLabel>
+        <text>EVANGELIO DE N. S. JESUCRISTO SEGÚN SAN MARCOS</text>
+    </navLabel>
+    <content src="file55.xhtml#acr56"/>
+</navPoint>
+<navPoint id="acr57" playOrder="60">
+    <navLabel>
+        <text>EVANGELIO DE N. S. JESUCRISTO SEGÚN SAN LUCAS</text>
+    </navLabel>
+    <content src="file56.xhtml#acr57"/>
+</navPoint>
+<navPoint id="acr58" playOrder="61">
+    <navLabel>
+        <text>EVANGELIO DE N. S. JESUCRISTO SEGÚN SAN JUAN</text>
+    </navLabel>
+    <content src="file57.xhtml#acr58"/>
+</navPoint>
+<navPoint id="acr59" playOrder="62">
+    <navLabel>
+        <text>HECHOS DE LOS APÓSTOLES</text>
+    </navLabel>
+    <content src="file58.xhtml#acr59"/>
+</navPoint>
+<navPoint id="acr60" playOrder="63">
+    <navLabel>
+        <text>EPÍSTOLAS PAULINAS</text>
+    </navLabel>
+    <content src="file59.xhtml#acr60"/>
+</navPoint>
+<navPoint id="acr61" playOrder="64">
+    <navLabel>
+        <text>CARTA A LOS ROMANOS</text>
+    </navLabel>
+    <content src="file60.xhtml#acr61"/>
+</navPoint>
+<navPoint id="acr62" playOrder="65">
+    <navLabel>
+        <text>PRIMERA CARTA A LOS CORINTIOS</text>
+    </navLabel>
+    <content src="file61.xhtml#acr62"/>
+</navPoint>
+<navPoint id="acr63" playOrder="66">
+    <navLabel>
+        <text>SEGUNDA CARTA A LOS CORINTIOS</text>
+    </navLabel>
+    <content src="file62.xhtml#acr63"/>
+</navPoint>
+<navPoint id="acr64" playOrder="67">
+    <navLabel>
+        <text>CARTA A LOS GÁLATAS</text>
+    </navLabel>
+    <content src="file63.xhtml#acr64"/>
+</navPoint>
+<navPoint id="acr65" playOrder="68">
+    <navLabel>
+        <text>CARTA A LOS EFESIOS</text>
+    </navLabel>
+    <content src="file64.xhtml#acr65"/>
+</navPoint>
+<navPoint id="acr66" playOrder="69">
+    <navLabel>
+        <text>CARTA A LOS FILIPENSES</text>
+    </navLabel>
+    <content src="file65.xhtml#acr66"/>
+</navPoint>
+<navPoint id="acr67" playOrder="70">
+    <navLabel>
+        <text>CARTA A LOS COLOSENSES</text>
+    </navLabel>
+    <content src="file66.xhtml#acr67"/>
+</navPoint>
+<navPoint id="acr68" playOrder="71">
+    <navLabel>
+        <text>PRIMERA CARTA A LOS TESALONICENSES</text>
+    </navLabel>
+    <content src="file67.xhtml#acr68"/>
+</navPoint>
+<navPoint id="acr69" playOrder="72">
+    <navLabel>
+        <text>SEGUNDA CARTA A LOS TESALONICENSES</text>
+    </navLabel>
+    <content src="file68.xhtml#acr69"/>
+</navPoint>
+<navPoint id="acr70" playOrder="73">
+    <navLabel>
+        <text>PRIMERA CARTA A TIMOTEO</text>
+    </navLabel>
+    <content src="file69.xhtml#acr70"/>
+</navPoint>
+<navPoint id="acr71" playOrder="74">
+    <navLabel>
+        <text>SEGUNDA CARTA A TIMOTEO</text>
+    </navLabel>
+    <content src="file70.xhtml#acr71"/>
+</navPoint>
+<navPoint id="acr72" playOrder="75">
+    <navLabel>
+        <text>CARTA A TITO</text>
+    </navLabel>
+    <content src="file71.xhtml#acr72"/>
+</navPoint>
+<navPoint id="acr73" playOrder="76">
+    <navLabel>
+        <text>CARTA A FILEMÓN</text>
+    </navLabel>
+    <content src="file72.xhtml#acr73"/>
+</navPoint>
+<navPoint id="acr74" playOrder="77">
+    <navLabel>
+        <text>CARTA A LOS HEBREOS</text>
+    </navLabel>
+    <content src="file73.xhtml#acr74"/>
+</navPoint>
+<navPoint id="acr75" playOrder="78">
+    <navLabel>
+        <text>EPÍSTOLAS CATÓLICAS</text>
+    </navLabel>
+    <content src="file74.xhtml#acr75"/>
+</navPoint>
+<navPoint id="acr76" playOrder="79">
+    <navLabel>
+        <text>CARTA DEL APÓSTOL SANTIAGO</text>
+    </navLabel>
+    <content src="file75.xhtml#acr76"/>
+</navPoint>
+<navPoint id="acr77" playOrder="80">
+    <navLabel>
+        <text>CARTAS DEL APÓSTOL SAN PEDRO</text>
+    </navLabel>
+    <content src="file76.xhtml#acr77"/>
+</navPoint>
+<navPoint id="acr78" playOrder="81">
+    <navLabel>
+        <text>PRIMERA CARTA DEL APÓSTOL SAN PEDRO</text>
+    </navLabel>
+    <content src="file77.xhtml#acr78"/>
+</navPoint>
+<navPoint id="acr79" playOrder="82">
+    <navLabel>
+        <text>SEGUNDA CARTA DEL APÓSTOL SAN PEDRO</text>
+    </navLabel>
+    <content src="file78.xhtml#acr79"/>
+</navPoint>
+<navPoint id="acr80" playOrder="83">
+    <navLabel>
+        <text>CARTAS DE SAN JUAN</text>
+    </navLabel>
+    <content src="file79.xhtml#acr80"/>
+</navPoint>
+<navPoint id="acr81" playOrder="84">
+    <navLabel>
+        <text>PRIMERA CARTA DEL APÓSTOL SAN JUAN</text>
+    </navLabel>
+    <content src="file80.xhtml#acr81"/>
+</navPoint>
+<navPoint id="acr82" playOrder="85">
+    <navLabel>
+        <text>SEGUNDA CARTA DEL APÓSTOL SAN JUAN</text>
+    </navLabel>
+    <content src="file81.xhtml#acr82"/>
+</navPoint>
+<navPoint id="acr83" playOrder="86">
+    <navLabel>
+        <text>TERCERA CARTA DEL APÓSTOL SAN JUAN</text>
+    </navLabel>
+    <content src="file82.xhtml#acr83"/>
+</navPoint>
+<navPoint id="acr84" playOrder="87">
+    <navLabel>
+        <text>CARTA DEL APÓSTOL SAN JUDAS</text>
+    </navLabel>
+    <content src="file83.xhtml#acr84"/>
+</navPoint>
+<navPoint id="acr85" playOrder="88">
+    <navLabel>
+        <text>EL APOCALIPSIS DEL APÓSTOL SAN JUAN</text>
+    </navLabel>
+    <content src="file84.xhtml#acr85"/>
+</navPoint>
+<navPoint id="acr86" playOrder="89">
+    <navLabel>
+        <text>COMENTARIO BÍBLICO</text>
+    </navLabel>
+    <content src="file85.xhtml#acr86"/>
+</navPoint>
+<navPoint id="acr87" playOrder="90">
+    <navLabel>
+        <text>SOBRE ESTA VERSIÓN</text>
+    </navLabel>
+    <content src="file86.xhtml#acr87"/>
+</navPoint>
+</navMap>
+</ncx>

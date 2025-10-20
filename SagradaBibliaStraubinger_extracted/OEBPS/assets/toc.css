@@ -1,0 +1,37 @@
+h1 {
+    padding-top: 15%;
+    padding-bottom: 15%;
+    text-align: center;
+    font-size: 1.1em;
+    font-weight: normal;
+}
+
+a {
+    color: #14c;
+    text-decoration: none;
+    font-weight: normal;
+    font-variant: normal;
+}
+
+.level1 {
+    font-size: 1em;
+    text-align: left;
+}
+
+.level2 {
+    font-size: .9em;
+    margin-left: 2em;
+    text-align: left;
+}
+
+.level3 {
+    font-size: .9em;
+    margin-left: 4em;
+    text-align: left;
+}
+
+.level4 {
+    font-size: .9em;
+    margin-left: 8em;
+    text-align: left;
+}
